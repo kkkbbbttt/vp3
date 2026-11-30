@@ -2,4 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?sni=usr-6b09ce88-api-v3.alcors.net&flow=xtls-rprx-vision&fp=firefox&security=tls#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
+vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:42238?path=/websocket&security=&encryption=none&type=ws#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
