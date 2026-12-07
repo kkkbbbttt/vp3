@@ -4,11 +4,4 @@
 
 ss://YWVzLTI1Ni1nY206dFFFQUE3Ny1reDBjaXFoLTNsdV9wSWxE@51.83.225.123:1080#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
 trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-trojan://2t19P7BWJYGjA-e6JWJre37YC4REvxuS@151.115.101.137:443?sni=static.24ip.me&type=tcp#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?security=tls&sni=pl2.omgcloud.ru&alpn=http/1.1&fp=chrome&type=grpc#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://2e52995e-daf9-55cf-8040-117616f60ef5@8.6.112.0:443?security=tls&sni=pl1.v2less.site&type=ws&host=pl1.v2less.site&path=/vless#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443/?type=grpc&encryption=none&flow=&serviceName=9de69a52a650&sni=b1fca7g.pl11.hopnode.icu&fp=chrome&security=reality&pbk=IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ&sid=761e084bfa7e0c78#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ae1.nfnpx.online&fp=chrome&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&sid=eda3fdbedf69a6a3&spx=/#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=fa3ea655619a3e78&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&encryption=none#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?security=reality&type=tcp&packetEncoding=xudp&sni=ae1.nfnpx.online&fp=chrome&flow=xtls-rprx-vision&sid=eda3fdbedf69a6a3&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&encryption=none#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
