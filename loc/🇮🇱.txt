@@ -1,0 +1,5 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
+
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?security=reality&type=grpc&mode=gun&serviceName=6b8f273de0a8&packetEncoding=none&sni=00a70eg.il1.safetunn.shop&fp=firefox&sid=93dc5bd3c245edc3&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B1
