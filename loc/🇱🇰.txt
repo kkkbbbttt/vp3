@@ -2,4 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.12.31:8080?host=free.nadun.store&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
