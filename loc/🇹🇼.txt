@@ -1,5 +1,0 @@
-//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
-
-vless://3963f2bd-4aea-4461-b8e5-d485c76de9ce@154.9.247.40:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I&sid=67e88077ab331caa&type=tcp&headerType=none&host=www.cloudflare.com&path=%2f#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
