@@ -2,12 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3b0hzTkQ4Z1Jub25va3lydzlHME5qZk92bWQ1SVdwc0VaWldLZkhZMmpN@38.207.142.92:3443#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.9:19999#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 ss://YWVzLTI1Ni1nY206RGRKcWpHQVE4UVp6Z1NPbjRyVS9LRzN6c05tK1NWckRFM3dNV3hWbEh0OD0=@47.242.116.137:10612#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
-trojan://UX82473651@185.14.47.138:443/?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
-trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
-trojan://c08498df-c401-4371-b517-159ccd497137@172.67.128.53:2087?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Floc-0%3Fed%3D2048&security=tls&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
-trojan://c08498df-c401-4371-b517-159ccd497137@104.25.72.124:2053?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Floc-0%3Fed%3D2048&security=tls&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
-vmess://eyJhZGQiOiIxNTYuMjQ1LjIzMi4yMzkiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6ImIxNWU0ODFkLTE3ZTQtNDFhOC04NGMyLTIzZDRmMDUxNGQ5YSIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0IjozNTA0MywicHMiOiJoYW1lZHA3MTo68J+HrfCfh7AiLCJ0bHMiOiIiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiJ9
-vless://d482e657-ef11-45d1-8fc9-1533a26ae35a@156.226.168.118:56045?security=none&type=tcp#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.154.98.199:18888#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+vmess://eyJhZGQiOiIxNTEuMjQ3LjQ0LjE3IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6ImhhbWVkcDcxOjrwn4et8J+HsCIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiIzOC41NS45Ni4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiIiLCJpZCI6ImU4ZDBmMWFkLTFiOWMtNGQ5Mi1hMzM0LTQ0OWRjNGMzOGZmOCIsIm5hbWUiOiJISyDwn4et8J+HsCB8IEBSYXlkaWthbHggfCBGRUZBNEMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MiLCJwb3J0IjoyMDgyLCJwcyI6ImhhbWVkcDcxOjrwn4et8J+HsCIsInNjeSI6ImF1dG8iLCJzbmkiOm51bGwsInRscyI6Im5vbmUiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ
+vmess://eyJ2IjpudWxsLCJwcyI6ImhhbWVkcDcxOjrwn4et8J+HsCIsImFkZCI6IjE1MS4yNDcuNDQuMTciLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOm51bGwsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9
+vless://d482e657-ef11-45d1-8fc9-1533a26ae35a@156.226.168.118:56045?security=none&encryption=none&type=tcp&headerType=none&path=%2f#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+vless://29bd7fe5-59dd-4f34-becf-36b2f8527c52@210.0.244.253:443?fp=chrome&pbk=sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE&security=reality&sid=ca82ffe0b09674f2&sni=cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
