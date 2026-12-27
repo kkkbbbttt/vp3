@@ -1,0 +1,5 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
+
+vmess://eyJhZGQiOiIzOC41NS45Ni4yNDYiLCJpZCI6ImU4ZDBmMWFkLTFiOWMtNGQ5Mi1hMzM0LTQ0OWRjNGMzOGZmOCIsInBvcnQiOiIyMDgyIiwic2N5IjoiYXV0byIsInYiOiIyIiwibmV0Ijoid3MiLCJob3N0IjoiIiwicGF0aCI6Ii92bWVzcyIsInRscyI6Im5vbmUiLCJwcyI6ImhhbWVkcDcxOjrwn4et8J+HsCJ9
